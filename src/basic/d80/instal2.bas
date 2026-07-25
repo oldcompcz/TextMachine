@@ -1,0 +1,1 @@
+1 CLEAR VAL "24063":LOAD *"TM30instal:Tmfn"+CHR$ PEEK VAL "64599"CODE :LOAD *"TM30instal:instal3"

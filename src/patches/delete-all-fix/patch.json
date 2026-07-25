@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "Pics/Delete all 512-byte clear",
+  "address_hex": "B2EB",
+  "length": 14,
+  "old_bytes": "2a6094545d2301ff013600edb0c9",
+  "new_bytes": "2a60943600545d1301ff01edb0c9",
+  "expected_patched_core_sha256": {
+    "d80": "4eb45da5dcdf5f20edcca71b01690d41ce3529a5f968d722359b32380ee35780",
+    "tape": "25d6064d7a95a091616beeec2b3069d2bb0d266d40a1761efc03d22a9fe2c3fe",
+    "installed_5e00": "bb244a62823345b9342f4a4839b342b9119de5c3b1f738e52d8886dae7ef8676"
+  }
+}

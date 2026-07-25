@@ -1,0 +1,2 @@
+# ZX Spectrum BASIC exact source v1
+1	{T:CLEAR}{T:VAL}"24063":{T:LOAD}*"TM30instal:Tmfn"+{T:CHR$}{T:PEEK}{T:VAL}"64599"{T:CODE}:{T:LOAD}*"TM30instal:instal3"

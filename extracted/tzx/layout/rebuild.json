@@ -1,0 +1,933 @@
+{
+  "schema": 1,
+  "source": "TextMachine.tzx",
+  "sha256": "a92aec34810457e6f62af82ec6ba8938565048ca095c4e3b488cc1245f19a544",
+  "size": 151555,
+  "header": "header.bin",
+  "blocks": [
+    {
+      "index": 1,
+      "id_hex": "30",
+      "kind": "text",
+      "file": "block-001-30.bin",
+      "size": 13
+    },
+    {
+      "index": 2,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-002-10.bin",
+      "size": 24
+    },
+    {
+      "index": 3,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-003-10.bin",
+      "size": 3378
+    },
+    {
+      "index": 4,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-004-10.bin",
+      "size": 24
+    },
+    {
+      "index": 5,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-005-10.bin",
+      "size": 943
+    },
+    {
+      "index": 6,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-006-10.bin",
+      "size": 24
+    },
+    {
+      "index": 7,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-007-10.bin",
+      "size": 5297
+    },
+    {
+      "index": 8,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-008-10.bin",
+      "size": 24
+    },
+    {
+      "index": 9,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-009-10.bin",
+      "size": 943
+    },
+    {
+      "index": 10,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-010-10.bin",
+      "size": 24
+    },
+    {
+      "index": 11,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-011-10.bin",
+      "size": 18863
+    },
+    {
+      "index": 12,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-012-10.bin",
+      "size": 24
+    },
+    {
+      "index": 13,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-013-10.bin",
+      "size": 53
+    },
+    {
+      "index": 14,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-014-10.bin",
+      "size": 24
+    },
+    {
+      "index": 15,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-015-10.bin",
+      "size": 53
+    },
+    {
+      "index": 16,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-016-10.bin",
+      "size": 24
+    },
+    {
+      "index": 17,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-017-10.bin",
+      "size": 1307
+    },
+    {
+      "index": 18,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-018-10.bin",
+      "size": 24
+    },
+    {
+      "index": 19,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-019-10.bin",
+      "size": 1307
+    },
+    {
+      "index": 20,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-020-10.bin",
+      "size": 24
+    },
+    {
+      "index": 21,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-021-10.bin",
+      "size": 1307
+    },
+    {
+      "index": 22,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-022-10.bin",
+      "size": 24
+    },
+    {
+      "index": 23,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-023-10.bin",
+      "size": 1307
+    },
+    {
+      "index": 24,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-024-10.bin",
+      "size": 24
+    },
+    {
+      "index": 25,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-025-10.bin",
+      "size": 89
+    },
+    {
+      "index": 26,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-026-10.bin",
+      "size": 24
+    },
+    {
+      "index": 27,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-027-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 28,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-028-10.bin",
+      "size": 24
+    },
+    {
+      "index": 29,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-029-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 30,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-030-10.bin",
+      "size": 24
+    },
+    {
+      "index": 31,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-031-10.bin",
+      "size": 117
+    },
+    {
+      "index": 32,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-032-10.bin",
+      "size": 24
+    },
+    {
+      "index": 33,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-033-10.bin",
+      "size": 6151
+    },
+    {
+      "index": 34,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-034-10.bin",
+      "size": 24
+    },
+    {
+      "index": 35,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-035-10.bin",
+      "size": 6151
+    },
+    {
+      "index": 36,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-036-10.bin",
+      "size": 24
+    },
+    {
+      "index": 37,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-037-10.bin",
+      "size": 2055
+    },
+    {
+      "index": 38,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-038-10.bin",
+      "size": 24
+    },
+    {
+      "index": 39,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-039-10.bin",
+      "size": 9
+    },
+    {
+      "index": 40,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-040-10.bin",
+      "size": 24
+    },
+    {
+      "index": 41,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-041-10.bin",
+      "size": 4007
+    },
+    {
+      "index": 42,
+      "id_hex": "30",
+      "kind": "text",
+      "file": "block-042-30.bin",
+      "size": 13
+    },
+    {
+      "index": 43,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-043-10.bin",
+      "size": 24
+    },
+    {
+      "index": 44,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-044-10.bin",
+      "size": 6151
+    },
+    {
+      "index": 45,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-045-10.bin",
+      "size": 24
+    },
+    {
+      "index": 46,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-046-10.bin",
+      "size": 4156
+    },
+    {
+      "index": 47,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-047-10.bin",
+      "size": 24
+    },
+    {
+      "index": 48,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-048-10.bin",
+      "size": 6151
+    },
+    {
+      "index": 49,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-049-10.bin",
+      "size": 24
+    },
+    {
+      "index": 50,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-050-10.bin",
+      "size": 3626
+    },
+    {
+      "index": 51,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-051-10.bin",
+      "size": 24
+    },
+    {
+      "index": 52,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-052-10.bin",
+      "size": 6919
+    },
+    {
+      "index": 53,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-053-10.bin",
+      "size": 24
+    },
+    {
+      "index": 54,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-054-10.bin",
+      "size": 6919
+    },
+    {
+      "index": 55,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-055-10.bin",
+      "size": 24
+    },
+    {
+      "index": 56,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-056-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 57,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-057-10.bin",
+      "size": 24
+    },
+    {
+      "index": 58,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-058-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 59,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-059-10.bin",
+      "size": 24
+    },
+    {
+      "index": 60,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-060-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 61,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-061-10.bin",
+      "size": 24
+    },
+    {
+      "index": 62,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-062-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 63,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-063-10.bin",
+      "size": 24
+    },
+    {
+      "index": 64,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-064-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 65,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-065-10.bin",
+      "size": 24
+    },
+    {
+      "index": 66,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-066-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 67,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-067-10.bin",
+      "size": 24
+    },
+    {
+      "index": 68,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-068-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 69,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-069-10.bin",
+      "size": 24
+    },
+    {
+      "index": 70,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-070-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 71,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-071-10.bin",
+      "size": 24
+    },
+    {
+      "index": 72,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-072-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 73,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-073-10.bin",
+      "size": 24
+    },
+    {
+      "index": 74,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-074-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 75,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-075-10.bin",
+      "size": 24
+    },
+    {
+      "index": 76,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-076-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 77,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-077-10.bin",
+      "size": 24
+    },
+    {
+      "index": 78,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-078-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 79,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-079-10.bin",
+      "size": 24
+    },
+    {
+      "index": 80,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-080-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 81,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-081-10.bin",
+      "size": 24
+    },
+    {
+      "index": 82,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-082-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 83,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-083-10.bin",
+      "size": 24
+    },
+    {
+      "index": 84,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-084-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 85,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-085-10.bin",
+      "size": 24
+    },
+    {
+      "index": 86,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-086-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 87,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-087-10.bin",
+      "size": 24
+    },
+    {
+      "index": 88,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-088-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 89,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-089-10.bin",
+      "size": 24
+    },
+    {
+      "index": 90,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-090-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 91,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-091-10.bin",
+      "size": 24
+    },
+    {
+      "index": 92,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-092-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 93,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-093-10.bin",
+      "size": 24
+    },
+    {
+      "index": 94,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-094-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 95,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-095-10.bin",
+      "size": 24
+    },
+    {
+      "index": 96,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-096-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 97,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-097-10.bin",
+      "size": 24
+    },
+    {
+      "index": 98,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-098-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 99,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-099-10.bin",
+      "size": 24
+    },
+    {
+      "index": 100,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-100-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 101,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-101-10.bin",
+      "size": 24
+    },
+    {
+      "index": 102,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-102-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 103,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-103-10.bin",
+      "size": 24
+    },
+    {
+      "index": 104,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-104-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 105,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-105-10.bin",
+      "size": 24
+    },
+    {
+      "index": 106,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-106-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 107,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-107-10.bin",
+      "size": 24
+    },
+    {
+      "index": 108,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-108-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 109,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-109-10.bin",
+      "size": 24
+    },
+    {
+      "index": 110,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-110-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 111,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-111-10.bin",
+      "size": 24
+    },
+    {
+      "index": 112,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-112-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 113,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-113-10.bin",
+      "size": 24
+    },
+    {
+      "index": 114,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-114-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 115,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-115-10.bin",
+      "size": 24
+    },
+    {
+      "index": 116,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-116-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 117,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-117-10.bin",
+      "size": 24
+    },
+    {
+      "index": 118,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-118-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 119,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-119-10.bin",
+      "size": 24
+    },
+    {
+      "index": 120,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-120-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 121,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-121-10.bin",
+      "size": 24
+    },
+    {
+      "index": 122,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-122-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 123,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-123-10.bin",
+      "size": 24
+    },
+    {
+      "index": 124,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-124-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 125,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-125-10.bin",
+      "size": 24
+    },
+    {
+      "index": 126,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-126-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 127,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-127-10.bin",
+      "size": 24
+    },
+    {
+      "index": 128,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-128-10.bin",
+      "size": 1543
+    },
+    {
+      "index": 129,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-129-10.bin",
+      "size": 24
+    },
+    {
+      "index": 130,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-130-10.bin",
+      "size": 1216
+    },
+    {
+      "index": 131,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-131-10.bin",
+      "size": 24
+    },
+    {
+      "index": 132,
+      "id_hex": "10",
+      "kind": "standard",
+      "file": "block-132-10.bin",
+      "size": 1307
+    }
+  ]
+}

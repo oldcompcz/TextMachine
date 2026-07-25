@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "historical_binaries": {
+    "textmachine-core-d80.bin": "2bab4209f0338cece225f0bbe430f6afb146153fe261df724b5c7e4e45c540fa",
+    "textmachine-core-tape.bin": "94f7bf8eef3ebc1e0f15a3b4ae7965dfd46ad9312352a4e67cf81e742bde3fc8",
+    "font-editor.bin": "cbd274345e8db06a4b90e9926c3b574f407886a1645f1c332115ce83c1ec3083",
+    "Tmbt01D.bin": "5567e3a1b59c84ef38234cd5c6726f4a7e647ed6bb3f55cd5a10f48abeb1a6b8",
+    "Tmbt01U.bin": "a3617e6701f362d9870317b5074c818bcad99ef134edab56ca8c9715f89bf5e7",
+    "Tmgc01D.bin": "68603ec1c898845bf5b4f2854a5d0543a66591627ebacd062fa85415b59c8034",
+    "Tmgc01U.bin": "68603ec1c898845bf5b4f2854a5d0543a66591627ebacd062fa85415b59c8034",
+    "cenxA.bin": "61d74cc84387312fe905149d7cfddffb97f72a2802b96e61472d8b45243b6398",
+    "cenxB.bin": "d487210fa3ef87479d2920d238d81e80b58cfee07f5f842312565058d0e81e84",
+    "rs232.bin": "c1c030dec2756d8e976fbffbfd2bd9569a1b9acb10b2eb85f5131c98e8f89523",
+    "d80-TMINSTAL.bin": "fe4a0fce84dc1bf18af7bcba77cd28cda585c78a0bf3fc29e384d6f04a138f4e",
+    "d80-instal2.bin": "02fad62f1a12a99e4b3bd9908e5949f80893187b5e58d09b77af9145dd5dbd51",
+    "tape-TMINSTAL.bin": "48d2c6ec6f67191609d16f03141df692775bf2804d973a10bd71b69e74a6629e",
+    "tape-instal2.bin": "362a694856485f9f091f073bf90501ae4e1211fcbd056312e33a196a9e8ae360"
+  },
+  "original_media": {
+    "TextMachine.tzx": "a92aec34810457e6f62af82ec6ba8938565048ca095c4e3b488cc1245f19a544",
+    "TextMachineInstall.d80": "3b0567b6e61dede888c58c40fff73245da62ce310d13dc1ef31c5befa734770c",
+    "TextMachineRun.d80": "d4be1baaefb2275a5aca610a24d08ad30a6062c508d218e09a4dae4d7a4262c4",
+    "TextMachine-CS-manual.pdf": "1bcc4869755e546daf355cf39e6d5e6d92aeaaa74c7db20555fb1677cc058250"
+  }
+}

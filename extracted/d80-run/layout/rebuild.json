@@ -1,0 +1,10 @@
+{
+  "image_name": "TextMachineRun.d80",
+  "sha256": "d4be1baaefb2275a5aca610a24d08ad30a6062c508d218e09a4dae4d7a4262c4",
+  "parts": [
+    "boot.bin",
+    "fat.bin",
+    "directory.bin",
+    "data-region.bin"
+  ]
+}

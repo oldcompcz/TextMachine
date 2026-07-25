@@ -1,0 +1,6 @@
+# ZX Spectrum BASIC exact source v1
+10	{T:PAPER}{T:VAL}"7":{T:INK}{T:VAL}"7":{T:CLEAR}{T:VAL}"24063"
+20	{T:LOAD}"Tmfn"+{T:CHR$}{T:PEEK}{T:VAL}"64599"{T:CODE}
+30	{T:LOAD}"Tm30t_save"{T:CODE}{T:VAL}"16384"
+40	{T:RANDOMIZE}{T:USR}{T:VAL}"16384"
+9999	{T:SAVE}"instal2"{T:LINE}{T:SGN}{T:PI}
